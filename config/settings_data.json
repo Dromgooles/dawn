@@ -164,14 +164,12 @@
         "type": "shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b",
         "disabled": true,
         "settings": {
+          "greeting_message": "Hello from Dromgooles! Message us here if you have any questions, and a staff member will be with you as soon as possible.",
           "button_color": "#0b3c5d",
-          "secondary_color": "#ffffff",
-          "ternary_color": "#333333",
           "button_icon": "chat_bubble",
           "button_text": "chat_with_us",
           "button_horizontal_position": "bottom_right",
-          "button_vertical_position": "lowest",
-          "greeting_message": "Hello from Dromgooles! Message us here if you have any questions, and a staff member will be with you as soon as possible."
+          "button_vertical_position": "lowest"
         }
       },
       "5946647744298494267": {
@@ -189,6 +187,11 @@
           "storefront_layout_drawer_position": "left",
           "storefront_layout_as_section_page": ""
         }
+      },
+      "5182184951224911228": {
+        "type": "shopify://apps/rapid-search/blocks/script/bd827795-feaa-41a8-9219-2b83f238aa7d",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
